@@ -1,5 +1,6 @@
   <p align="center">
-    <img alt="YDL Logo" src="/images/YDL-Logo-220px.png" width="220">
+    <img alt="YDL Logo" src="https://raw.githubusercontent.com/ydlearning/ydl-v2-front/master/images/YDL-Logo-220px.png" width="220">
+
   </p>
   <h1 align="center">Young And Digital Learning V2</h1>
   <p align="center">
@@ -54,7 +55,7 @@ This project was completed for the module "Programming Lab: Social Networking" a
 Version 2 is a further development of Young And Digital Learning.
 
 ## Setup tutorial
-[Setup](Setup.md)
+[Setup](https://github.com/ydlearning/ydl-v2-front/blob/master/Setup.md)
 
 ## Links 
 Our organization: [YoungAndDigitalLearning](https://github.com/ydlearning)
@@ -70,7 +71,7 @@ Wikipage: [wiki](../../wiki)
   
 ## Tech Stack YDL
 
-<img alt="Tech stack" target="_blank" src="/images/stack_features.jpg" href="https://raw.githubusercontent.com/ydlearning/ydl-v2-front/master/images/stack_features.jpg">
+<img alt="Tech stack" target="_blank" src="https://raw.githubusercontent.com/ydlearning/ydl-v2-front/master/images/stack_features.jpg" href="https://raw.githubusercontent.com/ydlearning/ydl-v2-front/master/images/stack_features.jpg">
 
 View bigger image file: [Image Link](https://raw.githubusercontent.com/ydlearning/ydl-v2-front/master/images/stack_features.jpg)
 
