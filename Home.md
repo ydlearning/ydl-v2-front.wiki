@@ -1,20 +1,20 @@
   <p align="center">
     <img alt="YDL Logo" src="https://raw.githubusercontent.com/ydlearning/ydl-v2-front/master/images/YDL-Logo-220px.png" width="220">
-
   </p>
   <h1 align="center">Young And Digital Learning V2</h1>
   <p align="center">
   <!-- Website up status -->
-  <a target="_blank" href="https://stats.uptimerobot.com/gkNylh6kW">
-    <img alt="Website" src="https://img.shields.io/website/https/ydlearning.com.svg?down_message=offline&style=for-the-badge">
+  <a target="_blank" href="https://stats.uptimerobot.com/jnNBohE9w">
+    <img alt="Website up" src="https://img.shields.io/website/https/ydlearning.github.io.svg?down_message=offline&style=for-the-badge">
   </a>
   <!-- Website Uptime -->
-  <a target="_blank" href="https://stats.uptimerobot.com/gkNylh6kW">
-    <img alt="Uptime Robot ratio (7 days)" src="https://img.shields.io/uptimerobot/ratio/7/m782514105-1ce7905797e182036125da74.svg?style=for-the-badge">
+  <a target="_blank" href="https://stats.uptimerobot.com/jnNBohE9w">
+    <img alt="Uptime Robot ratio (7 days)" src="https://img.shields.io/uptimerobot/ratio/7/m782514222-44cd38ed633d998b4cdf9f76.svg?style=for-the-badge">
   </a>
-  <!-- Vulnerabilities -->
+  <br>
+  <!-- Vulnerabilities
   <a target="_blank" href="https://snyk.io/test/github/ydlearning/ydl-v2-front">
-    <img alt="Snyk Vulnerabilities for GitHub Repo" src="https://img.shields.io/snyk/vulnerabilities/github/ydlearning/ydl-v2-front.svg?style=for-the-badge">
+    <img alt="Snyk Vulnerabilities for GitHub Repo" src="https://img.shields.io/snyk/vulnerabilities/github/ydlearning/ydl-v2-front.svg?style=for-the-badge"> -->
   </a>
   <!-- Code Quality Codacy -->
 <a target="_blank" href="https://www.codacy.com/app/YD-Learning/ydl-v2-front?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=ydlearning/ydl-v2-front&amp;utm_campaign=Badge_Grade">
@@ -44,25 +44,25 @@
 
 ## Frontend
 
-### ydl-front submodule frontend
+### ydl-front frontend
 
-Website for Y&D Learning made with Vue.
+Website for Y&D Learning made with Vue CLI + Vuetify.
 
-This project was completed for the module "Programming Lab: Social Networking" at TU Berlin.
+Version 1 (V1) of this this project was completed for the module "Programming Lab: Social Networking" at TU Berlin.
 
 ### Version 2 (V2)
 
-Version 2 is a further development of Young And Digital Learning.
+Version 2 is a further development of Young And Digital Learning. The UI was completely redesigned using Vuetify.
 
 ## Setup tutorial
-[Setup](https://github.com/ydlearning/ydl-v2-front/blob/master/Setup.md)
+[Setup](Setup.md)
 
 ## Links 
-Our organization: [YoungAndDigitalLearning](https://github.com/ydlearning)
+Our organization on GitHub: [YoungAndDigitalLearning](https://github.com/ydlearning)
 
-Homepage: [www.ydlearning.com](https://ydlearning.com/)
+Homepage: [www.ydlearning.github.io/ydl-v2-front](https://ydlearning.github.io/ydl-v2-front/)
 
-Wikipage: [wiki](../../wiki)
+Documentation: [ydlearning.github.io/ydl-v2-front/documentation](https://ydlearning.github.io/ydl-v2-front/documentation/#/)
 
 ## Modules
 
@@ -71,7 +71,7 @@ Wikipage: [wiki](../../wiki)
   
 ## Tech Stack YDL
 
-<img alt="Tech stack" target="_blank" src="https://raw.githubusercontent.com/ydlearning/ydl-v2-front/master/images/stack_features.jpg" href="https://raw.githubusercontent.com/ydlearning/ydl-v2-front/master/images/stack_features.jpg">
+<img alt="Tech stack" target="_blank" src="/images/stack_features.jpg" href="https://raw.githubusercontent.com/ydlearning/ydl-v2-front/master/images/stack_features.jpg">
 
 View bigger image file: [Image Link](https://raw.githubusercontent.com/ydlearning/ydl-v2-front/master/images/stack_features.jpg)
 
